@@ -114,7 +114,7 @@ export async function analyzeStoresWithGroq(
   _referencePrice: number,
   _primaryTitle: string
 ): Promise<Record<string, AiStoreAnalysis>> {
-  // PriceDropAI supports strictly Amazon, Meesho, Flipkart, and Myntra.
+  // Pricelurx supports strictly Amazon, Meesho, Flipkart, and Myntra.
   // Their results are collected via live provider extraction.
   // Zero AI requests or synthetic quotes are generated for unwanted stores.
   return {};

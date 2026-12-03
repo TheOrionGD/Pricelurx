@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: pricedropai-backend
+    name: pricelurx-backend
     runtime: node
     plan: free
     region: oregon

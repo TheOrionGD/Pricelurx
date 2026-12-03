@@ -1,6 +1,6 @@
-# PriceDropAI Backend Aggregation Engine
+# Pricelurx Backend Aggregation Engine
 
-High-performance Node.js & TypeScript multi-platform e-commerce search and price comparison backend for PriceDropAI.
+High-performance Node.js & TypeScript multi-platform e-commerce search and price comparison backend for Pricelurx.
 
 ---
 
@@ -71,7 +71,7 @@ server/
    * **Build Command**: `npm install && npm run build`
    * **Start Command**: `npm start`
    * **Plan**: Free
-5. Click **Create Web Service**. Render will assign a public URL (e.g., `https://pricedropai-backend.onrender.com`).
+5. Click **Create Web Service**. Render will assign a public URL (e.g., `https://Pricelurx-backend.onrender.com`).
 
 ### Option 2: Render Blueprint
 * Render will automatically detect `render.yaml` inside `server/` if you deploy via Blueprint.

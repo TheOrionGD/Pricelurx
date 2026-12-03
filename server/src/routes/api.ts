@@ -18,7 +18,7 @@ router.get('/health', (_req: Request, res: Response) => {
   const mem = process.memoryUsage();
   res.json({
     status: 'ok',
-    service: 'PriceDropAI Server',
+    service: 'Pricelurx Server',
     uptime: `${Math.round(process.uptime())}s`,
     memory: {
       rss: `${Math.round(mem.rss / 1024 / 1024)} MB`,

@@ -32,7 +32,7 @@ app.get(['/privacy-policy', '/privacy-policy.html'], (_req: Request, res: Respon
 // Root landing & Render health check
 app.get('/', (_req: Request, res: Response) => {
   res.json({
-    name: 'PriceDropAI Aggregation Engine',
+    name: 'Pricelurx Aggregation Engine',
     version: '1.0.0',
     status: 'online',
     privacyPolicy: '/privacy-policy',
@@ -49,7 +49,7 @@ app.use('/api', apiRouter);
 // Start server
 app.listen(PORT, () => {
   console.log(`========================================`);
-  console.log(`🚀 PriceDropAI Backend running on port ${PORT}`);
+  console.log(`🚀 Pricelurx Backend running on port ${PORT}`);
   console.log(`🔗 Local: http://localhost:${PORT}`);
   console.log(`🌐 Ready for Render Deployment`);
   console.log(`========================================`);

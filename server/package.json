@@ -2,7 +2,7 @@
   "name": "pricedrop-backend",
   "version": "1.0.0",
   "type": "module",
-  "description": "Real-time Multi-Platform Price Comparison & Scraping Backend for PriceDropAI",
+  "description": "Real-time Multi-Platform Price Comparison & Scraping Backend for Pricelurx",
   "main": "dist/index.js",
   "scripts": {
     "build": "tsc",
@@ -21,7 +21,7 @@
     "meesho",
     "myntra"
   ],
-  "author": "PriceDropAI Team",
+  "author": "Pricelurx Team",
   "license": "MIT",
   "dependencies": {
     "@types/cors": "^2.8.17",

@@ -17,11 +17,11 @@ val geminiApiKey = localProperties.getProperty("GEMINI_API_KEY")
     ?: ""
 
 android {
-    namespace = "com.pricedropai.myapp"
+    namespace = "com.pricelurx.myapp"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.pricedropai.myapp"
+        applicationId = "com.pricelurx.myapp"
         minSdk = 26
         targetSdk = 36
         versionCode = 20
@@ -33,10 +33,10 @@ android {
 
     signingConfigs {
         create("release") {
-            storeFile = file("pricedropai-release.jks")
-            storePassword = "pricedropai2026"
-            keyAlias = "pricedropai_key"
-            keyPassword = "pricedropai2026"
+            storeFile = file("pricelurx-release.jks")
+            storePassword = "pricelurx2026"
+            keyAlias = "pricelurx_key"
+            keyPassword = "pricelurx2026"
         }
     }
 

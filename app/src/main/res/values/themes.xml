@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <!-- Base application theme -->
-    <style name="Theme.PriceDropAI" parent="android:Theme.Material.Light.NoActionBar">
+    <style name="Theme.Pricelurx" parent="android:Theme.Material.Light.NoActionBar">
         <item name="android:windowBackground">#0F172A</item>
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
@@ -11,6 +11,6 @@
     <style name="Theme.App.Starting" parent="Theme.SplashScreen">
         <item name="windowSplashScreenBackground">#0F172A</item>
         <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item>
-        <item name="postSplashScreenTheme">@style/Theme.PriceDropAI</item>
+        <item name="postSplashScreenTheme">@style/Theme.Pricelurx</item>
     </style>
 </resources>

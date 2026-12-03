@@ -6,7 +6,7 @@ SECTION 1 — APPLICATION DETAILS
 PriceDrop AI
 
 2. Package Name / Application ID
-com.pricedropai.myapp
+com.Pricelurx.myapp
 
 3. Application Type
 - App
@@ -112,7 +112,7 @@ SECTION 4 — PRIVACY AND DATA SAFETY
 - Authentication information (Locally salted password hash for profile protection)
 
 23. Privacy Policy URL
-https://pricedropai-backend.onrender.com/privacy-policy
+https://Pricelurx-backend.onrender.com/privacy-policy
 
 24. Can users request deletion of their data?
 - Yes (Users can clear search history, remove watchlist trackers, and logout to wipe local profile credentials directly within the app)

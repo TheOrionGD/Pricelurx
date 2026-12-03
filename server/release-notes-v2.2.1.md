@@ -1,4 +1,4 @@
-## PriceDropAI v2.2.1 (Build 18)
+## Pricelurx v2.2.1 (Build 18)
 
 ### 🚀 What's New & Fixed in this Release
 

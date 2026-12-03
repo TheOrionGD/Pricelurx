@@ -22,6 +22,6 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "PriceDropAI"
+rootProject.name = "Pricelurx"
 include(":app")
  
